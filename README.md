@@ -20,7 +20,7 @@
 كما يمكن فتح `index.html` مباشرة من الجهاز دون إنترنت.
 
 ## معاينة مواقع التواصل
-وسوم المعاينة (Open Graph وTwitter) في `index.html` تشير إلى `https://atleqbom.vercel.app/` وتستخدم الصورة `og-image.png`. عند تغيير الرابط عدّل الأسطر الثلاثة (`og:url` و`og:image` و`twitter:image`).
+وسوم المعاينة (Open Graph وTwitter) في `index.html` تشير إلى `https://atleqbom-gm.vercel.app/` وتستخدم الصورة `og-image.png`. عند تغيير الرابط عدّل الأسطر الثلاثة (`og:url` و`og:image` و`twitter:image`).
 المنصات تحفظ المعاينة القديمة مؤقتًا، لذا أعد فحص الرابط بعد كل تعديل.
 
 ## شاشة البداية
